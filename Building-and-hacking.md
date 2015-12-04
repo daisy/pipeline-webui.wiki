@@ -5,7 +5,7 @@ This page will help you set up a development environment and presents a developm
 - Java 8
 - Play framework, automatically downloaded and installed with `./activator`
 - Ivy, also installed automatically
-- All code related to communicating with the Pipeline engine through the web API lives in [pipeline-clientlib-java][]
+- All code related to communicating with the Pipeline engine through the web API lives in [pipeline-clientlib-java][]. The clientlib-java submodule is for parsing and serializing the XML that is received from and sent to the engine. The clientlib-java-http submodule is for the HTTP communication and uses clientlib-java.
 - In order to test the complete functionality of the UI, a running instance of the Pipeline engine is required.
 
 ### Building
