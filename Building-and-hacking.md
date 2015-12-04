@@ -10,6 +10,7 @@ This page will help you set up a development environment and presents a developm
 
 ### Building
 
+- For the latest up to date version, check out the branch "big-update".
 - Make sure `$JAVA_HOME` points to Java 8.
 - For some reason the application is unable to initialize the database itself, therefore upon the first run copy a clean pre-initialized version of the database:
 
