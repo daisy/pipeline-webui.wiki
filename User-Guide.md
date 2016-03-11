@@ -1,15 +1,5 @@
 **NOTE:** The instructions in this user guide was originally written for version 1.6 of the Pipeline 2 Web UI, and might need some adjustments in some places.
 
-## First Use
-
-The first time that you use the Web UI, you will be asked to create an administrative account. You are able to create additional administrators later. This administrator will be named "Administrator", but you can change the name later as well.
-
-For the Web UI to be able to communicate with the Pipeline 2 Engine, you must tell it where to find the Web API endpoint of the Pipeline 2 Engine. A common configuration is to run the Web API endpoint on the same computer as the Web UI, on port 8181 or 8182. If this is the case, a message will appear saying that a Pipeline 2 Engine is running at one of those addresses, and a button to choose that address.
-
-If the Pipeline 2 Engine at the given Web API endpoint requires authentication, you will be required to provide the authentication ID and the secret text.
-
-When the administrator account and the Web API is configured, a welcome message will appear, and you are ready to start using the Pipeline 2 Web UI.
-
 ## Create Job
 
 Clicking the "Get Started" button on the welcome screen, or the "Create Job" item in the top navigation bar, will take you to the page where you create jobs. You can start either uploading the files you want to process, or choose the script you want to run.
@@ -40,9 +30,17 @@ A link is also provided to a more detailed log. The detailed log is a text file 
 
 By clicking the "Jobs" item in the top navigation menu you will be presented with a list of jobs. Normal users will see only their own jobs, while administrators can see everyones jobs. An icon in the first column indicates the state of the job (queued, running, failed, success). The second column gives the job name.
 
+## Templates
+
+For more information on templates, see the [Templating wiki page](../Templating).
+
 ## About Page
 
 The about page contains a description of what DAISY Pipeline 2 is as well as external links to where you can find more information and get support. At the bottom, the version of the Pipeline 2 Engine and the Web UI are stated.
+
+## Account settings
+
+In the account settings you can change your name, email and password.
 
 ## Admin Settings (for administrators)
 
