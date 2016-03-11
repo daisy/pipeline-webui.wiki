@@ -2,7 +2,7 @@
 
 ## First Use
 
-**NOTE:** The instructions in this user guide was originally written for version 1.6 of the Pipeline 2 Web UI, and might need some adjustments in some places.
+**NOTE:** These instructions were originally written for version 1.6 of the Pipeline 2 Web UI, and might need some adjustments in some places.
 
 The first time that you use the Web UI, you will be asked to create an administrative account. You are able to create additional administrators later. This administrator will be named "Administrator", but you can change the name later as well.
 
