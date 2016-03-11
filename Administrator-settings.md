@@ -1,3 +1,5 @@
+**NOTE:** These instructions were originally written for version 1.6 of the Pipeline 2 Web UI, and might need some adjustments in some places.
+
 ## Users and Permissions
 
 The "Users and Permissions" tab lets you configure who gets access to the Web UI. The "General settings" contains two items; "Authentication" and "Show optional parameters". If you find that you need to use optional parameters of a script a lot (when creating jobs) then it might be a good idea to enable the "Show optional parameters" option so that you don't have to expand them all the time. The "Authentication" option has three modes; Public, Guest and Authenticated. In authenticated mode, only users with a username and password can log in. In guest mode, users will be presented with the login page, but has the option of logging in as a guest. In public mode, users are automatically logged in as a public user.
