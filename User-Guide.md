@@ -48,4 +48,4 @@ The about page contains a description of what DAISY Pipeline 2 is as well as ext
 
 Administrators have access to the "Admin settings" page, where they can configure several aspects of the Web UI; Users and Permissions, the Pipeline 2 Web API, Upload directory, E-mail settings, Maintenance, and Appearance.
 
-For more info, see the [Administrator settings] page.
+For more info, see the [Administrator settings](../Administrator-Settings) page.
