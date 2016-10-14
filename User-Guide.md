@@ -32,7 +32,7 @@ By clicking the "Jobs" item in the top navigation menu you will be presented wit
 
 ## Templates
 
-For more information on templates, see the [Templating wiki page](../Templating).
+For more information on templates, see the [Templating wiki page](Templating).
 
 ## About Page
 
@@ -46,4 +46,4 @@ In the account settings you can change your name, email and password.
 
 Administrators have access to the "Admin settings" page, where they can configure several aspects of the Web UI; Users and Permissions, the Pipeline 2 Web API, Upload directory, E-mail settings, Maintenance, and Appearance.
 
-For more info, see the [Administrator settings](../Administrator-Settings) page.
+For more info, see the [Administrator settings](Administrator-settings) page.
