@@ -1,3 +1,5 @@
+# Templating
+
 ## Table of contents
 
 - [Listing templates](#listing-templates)

@@ -1,3 +1,5 @@
+# Administrator Settings
+
 **NOTE:** These instructions were originally written for version 1.6 of the Pipeline 2 Web UI, and might need some adjustments in some places.
 
 ## Users and Permissions

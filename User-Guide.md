@@ -1,3 +1,5 @@
+# Web User Interface Guide
+
 **NOTE:** The instructions in this user guide was originally written for version 1.6 of the Pipeline 2 Web UI, and might need some adjustments in some places.
 
 ## Create Job
